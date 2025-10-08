@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<meta
+			name="description"
+			content="A page showcasing work done by Eri"
+		/>
+		<link
+			rel="stylesheet"
+			href="./style.css"
+		/>
+		<title>Portfolio for Eri</title>
+	</head>
+
+	<body>
+		<header>
+			<nav>
+				<img
+					src="./resources/icon.png"
+					id="logo"
+				/>
+				<ul>
+					<li><a href="#home">Home</a></li>
+					<li><a href="#art">Art</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#form">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section
+				class="main-container"
+				id="home"
+			>
+				<div class="title container">
+					<hgroup>
+						<h1 class="header">A Collection Of Work Created By Eri.</h1>
+						<h3 class="bio">
+							Content creator - Artist - Unity gameplay programmer - Full stack
+							web developer - Cat parent
+						</h3>
+					</hgroup>
+				</div>
+
+				<div class="headshot container">
+					<article>
+						<img
+							class="bio-pic"
+							src="./resources/mee.png"
+							alt="A picture os my vtuber avatar."
+						/>
+						<img
+							class="bio-pic"
+							src="./resources/mee.png"
+							alt="A picture os my vtuber avatar."
+						/>
+						<img
+							class="bio-pic"
+							src="./resources/mee.png"
+							alt="A picture os my vtuber avatar."
+						/>
+
+						<figcaption>
+							My vtuber avatar, that I designed and rigged.
+						</figcaption>
+						<br />
+						<p class="headshot-text">
+							Creating my very own vtuber model and rigging it was not as
+							difficult as i expected, i then went on to rig a few more for
+							friends and really enjoyed the experience. I would link my Twitch
+							account here but it is absolutely filthy, rated R, some of the
+							things that came out of my mouth when streaming was unholy to say
+							the least.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<div class="med-divider"></div>
+
+			<section
+				class="panel"
+				id="art"
+			>
+				<div class="border container">
+					<article>
+						<figcaption
+							style="text-align: left; width: fit-content; margin-left: 0"
+						>
+							Hover to enlarge +
+						</figcaption>
+						<img
+							class="artshowcase"
+							src="./resources/emotes1.png"
+						/>
+						<p class="art-text">
+							I drew and animated many emotes for my friends, it was something i
+							really enjoyed doing because the joy from them when
+							<i>
+								presented them the emote was priceless, my emotes have been used
+								in Discord and on Twitch.
+							</i>
+						</p>
+					</article>
+				</div>
+				<br /><br />
+				<div class="border container">
+					<article>
+						<figcaption
+							style="text-align: left; width: fit-content; margin-left: 0"
+						>
+							Hover to enlarge +
+						</figcaption>
+						<img
+							class="artshowcase"
+							src="./resources/art1.png"
+						/>
+						<p class="art-text">
+							I started drawing back in 2022, at first I was useless but after
+							constant persistance I improved greatly, here is some of my best
+							works, I also drew R rated images upon request for friends which
+							was very fun to do.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<div class="med-divider"></div>
+
+			<section id="about">
+				<div class="container panel border">
+					<article class="exposition">
+						<hgroup>
+							<h3>Who am I?</h3>
+						</hgroup>
+						<p>
+							I am what i am, meaning i am no less and no more than what i feel,
+							I have always wanted to become a gameplay programmer, so i learned
+							how to use Unity I spent years just goofing around in the engine,
+							learning constantly, I even learned how to use Blender to make 3D
+							models, I realized that my games would just be programmer art
+							visuals so I took it upon myself to improve my artistic skills
+							with great success, my ultimate end goal is to integrate AI into
+							gaming to enrich experiences. I have a passion for pokemon and my
+							cat, I have adored pokemon since the 90s so it's a legacy interest
+							for me, I have always been a gamer, my first consoles were SNES
+							and Sega Genesis and i have had every console since. My cat Lola
+							is such an adorable cat, she is my world and my whole world.
+						</p>
+						<a href="mailto:notarealemail@gmail.com"
+							><p style="padding-top: 45px">Send email</p></a
+						>
+					</article>
+				</div>
+			</section>
+
+			<section
+				class="signUpForm"
+				id="form"
+			>
+				<div class="container border">
+					<h2 class="form-header">Contact Form</h2>
+					<br />
+					<form method="post">
+						<p style="color: crimson">* Required</p>
+
+						<div class="formElement">
+							<label
+								for="username"
+								class="user-label"
+								>Username:
+								<p style="color: crimson; display: inline">*</p></label
+							><br />
+							<input
+								type="text"
+								name="username"
+								id="username"
+								minlength="6"
+								maxlength="12"
+								placeholder="Enter a username..."
+								required
+							/>
+						</div>
+
+						<div class="formElement">
+							<label
+								for="email"
+								class="email-label"
+								>Email:
+								<p style="color: crimson; display: inline">*</p></label
+							><br />
+							<input
+								type="email"
+								name="email"
+								id="email"
+								placeholder="Enter an email..."
+								required
+							/>
+						</div>
+
+						<div class="formElement">
+							<label
+								for="phone"
+								class="phone-label"
+								>Phone number: </label
+							><br />
+							<input
+								type="tel"
+								name="phone"
+								id="phone"
+								placeholder="Enter a phone number..."
+								pattern="/0-9/"
+							/>
+						</div>
+
+						<div class="formElement">
+							<label
+								for="message"
+								class="message-label"
+								>Message: </label
+							><br />
+							<textarea
+								id="message"
+								rows="10"
+							></textarea>
+						</div>
+
+						<br />
+						<input
+							class="button"
+							type="submit"
+							value="Submit"
+						/>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<hgroup>
+				<h4>Eri © 2025</h4>
+			</hgroup>
+		</footer>
+	</body>
+</html>
