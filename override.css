@@ -1,0 +1,46 @@
+:root {
+	--main-font: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+	--page-color: #222222;
+	--section-color: #444444;
+	--divider-color: #a51659;
+	--font-color: #dddddd;
+	--gradient: linear-gradient(to right, #b62450, #9198e5);
+}
+
+* {
+	color: white;
+}
+
+#logo {
+	width: 50px;
+	height: 50px;
+}
+
+.bg-secondary {
+	background-color: rgb(145, 13, 68) !important;
+}
+
+.bg-primary {
+	background-color: rgb(36, 36, 36) !important;
+}
+
+.navbar {
+	background: var(--gradient) !important;
+}
+
+.navbar-brand {
+	color: var(--font-color);
+}
+
+.offcanvas-body {
+	background: var(--gradient) !important;
+}
+
+.offcanvas-header {
+	background: var(--gradient) !important;
+}
+
+.nav-link {
+	color: var(--font-color);
+}
